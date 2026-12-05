@@ -1,27 +1,24 @@
-Radhika Wash Manager v3.3.28 — Compact Home Dashboard
+Radhika Wash Manager v3.3.29 — Salary & Incentives Two Tabs
 
-Home-only layout update:
-- Six KPIs: Today's Washes, Today's Collection, Monthly Washes, Monthly Collection,
-  Total Pending Payments, and Estimated Monthly Profit/Loss (sales basis).
-- A single prominent New Wash shortcut.
-- Exactly the three latest wash entries, with a View all records route.
-- Collections over 7 days shown only when expanded.
-- Expenses & Profit, Daily Cash Closing, Customers, Wash Queue, Stock,
-  Memberships, Reports, Attendance and Salary available under More Business Tools.
-- Existing low-stock and live demo-data warnings preserved.
+What changed:
+- Salary & Incentives has two tabs: Salary & Payments (default) and Incentive Settings.
+- Salary & Payments keeps: salary month and attendance, monthly payable summary,
+  employee salary advances, printable salary slips, salary paid register.
+- Incentive Settings keeps the original: daily incentive slabs, starting wash numbers,
+  and complete/exterior/interior service rates. Existing edit dialogs remain intact.
+- Long incentive explanations are folded under accessible More details & examples links.
+- Tab selection is remembered while using the app in the current browser session.
+- No salary or incentive calculation rules, payment transactions, stored records,
+  backup schema, Drive sync logic, or receipt logic were changed.
+- Home page and Records/Reports tabs remain as in v3.3.28.
 
-No changes to saved records, salaries, incentives, prices, receipts, reports,
-backups, Google Drive configuration, or financial-calculation functions.
-The former repeated dashboard KPI sections and the long 'Staff incentives today'
-block are no longer rendered on Home; staff information remains on Salary.
+Install:
+1. From your existing live app, export Full JSON Backup first.
+2. Deploy ALL SIX files from this ZIP to the same GitHub Pages repo/folder.
+3. Refresh online and check the UI says v3.3.29.
+4. Open Salary > Salary & Payments, then Incentive Settings; check the rates.
+5. Do NOT clear browser or installed-app storage during update.
 
-Deployment:
-1. Export Full JSON Backup from the existing installed live app before updating.
-2. Replace the six files in your CURRENT GitHub Pages repository with this zip.
-3. Refresh online and verify Home heading v3.3.28.
-4. Check New Wash, Records, Salary, and More Business Tools.
-5. Do not clear browser/app data; direct file:// HTML may use different storage.
-
-Note: Estimated profit/loss uses month work-date sales minus operating expenses
-and estimated payroll; it is NOT cash balance. Monthly collection uses received
-payments plus membership/other income.
+Note: A direct HTML file opened from Downloads may use a different browser storage
+origin than your installed PWA. Do not expect the local file to show live records.
+Actual Google Drive sync and physical Android installation remain to be checked on device.
