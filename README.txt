@@ -1,23 +1,19 @@
-Radhika Wash Manager v3.3.26 — Salary Workflow Update
+Radhika Wash Manager v3.3.27 — Records & Reports UI Update
 
-Changed (Salary & Incentives page only):
-- Monthly salary summary and Mark Attendance stay at the top.
-- Employee Salary Advances follows the summary.
-- Salary Slips & Final Payable comes next.
-- Salary Paid Register (separate from Daily Incentive) comes next.
-- Daily incentive slabs, Incentive Starting Rules, and Service-wise Incentive Settings are grouped at the bottom inside a collapsible Incentive Configuration panel (collapsed by default).
-- The panel keeps its open/closed state when the page refreshes from a saved setting within the same app session.
+New Records page:
+- Records and Reports tabs with keyboard-accessible buttons.
+- Compact date/vehicle/payment/search filters and three KPI cards in Records.
+- Newest-first compact expandable wash cards; Receipt, Pay, Refund, Edit, Delete preserved.
+- 15 records per page for less scrolling; existing pagination remains.
+- Reports contains expandable vehicle-wise income, daily summary, and daily worker incentive/payment sections.
+- Exports: Wash Records CSV, Vehicle Category CSV, Incentive CSV.
+- Filters and report expansion state preserved while interacting during a session.
 
-Unchanged:
-- All wash records, vehicle-wise filters and reports in Records, default prices, photo gallery support, salary payment/advance calculation, daily incentive rates, attendance rules, backup and restore, and cloud configuration.
-- No database or schema migrations. Existing earned/paid amounts are not recalculated by this visual change.
+No changes to saved database, worker incentive, payroll, payment, wash records, photo capture or backup formats. Report values use existing source calculations. New report layout may show different formatting only.
 
 Deployment:
-1. Export Full JSON Backup from your currently installed LIVE app first; store the file outside the app.
-2. Extract ZIP and replace the six files in your existing GitHub Pages repository.
-3. Online refresh the same installed PWA (the shell cache is now v3.3.26).
-4. Check Salary page: Month > Advances > Slips > Salary Paid > Incentive Configuration.
-5. Open the incentive configuration panel to reach the old three settings.
-6. Do not clear app/browser data. Opening downloaded HTML from file:// uses different storage than your installed PWA.
-
-Test Mode: use '?mode=test' on an HTTP origin for a test-only database.
+1. Save Full JSON Backup in the existing installed PWA.
+2. Extract this zip to your CURRENT GitHub Pages repository, replacing its six files.
+3. Refresh while online and verify v3.3.27 in the app heading.
+4. Do NOT clear browser data or storage.
+5. If the app is opened as a downloaded HTML file, its data will not automatically match the installed PWA: use backup/restore as appropriate.
