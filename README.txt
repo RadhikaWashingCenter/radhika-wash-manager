@@ -1,20 +1,16 @@
-Radhika Wash Manager v3.3.24 — Vehicle Category Reports
+Radhika Wash Manager v3.3.25 — Clean Home Dashboard
 
-New:
-- Home > Vehicle-wise Wash Summary: Today / This Month / All Time.
-- Separate counts: Cars, Bikes, Scooty, Tractor, Tractor + Trolley, Bus, Truck, Other Vehicles, Unclassified.
-- Billed wash sales, collected to date and pending payments, separated by vehicle group.
-- Tap home category cards to filter Records for the same period.
-- Records > Vehicle Category filter, comparative category-wise income table, and CSV export.
-- Historical Custom Vehicle entries with unknown type remain Unclassified; no guesses or back-filling.
-- Read-only reporting: does not alter saved entries, worker incentives, payment history or salary.
+Changed:
+- Removed the Vehicle-wise Wash Summary panel from Home Dashboard.
+- Home retains its existing overall KPIs, navigation shortcuts, and other business features.
+- Records retains Vehicle Category filter, Vehicle-wise Income report, detailed wash list, and Category CSV export from v3.3.24.
+- No changes to saved wash records, payment data, salary, incentives, prices or category calculations.
 
-Accounting:
-- Counts use wash date, collected is linked payments RECEIVED TO DATE (could be paid after wash date).
-- Membership sales and other income are NOT allocated to individual wash categories; see Finance.
+Deployment:
+1. In the currently installed app, export Full JSON Backup and retain an external copy.
+2. Extract this ZIP and replace the six files in your existing GitHub Pages PWA repository.
+3. Connect to the internet and refresh/reopen the PWA to receive updated cache v3.3.25.
+4. Confirm the Home summary panel is gone and Records still shows category reports.
+5. Do not clear browser/app storage; doing so can remove locally stored business records.
 
-Installation:
-- First export Full JSON Backup; keep a separate copy.
-- Replace all six GitHub Pages files with the contents of this ZIP, on the existing app site.
-- After deploy, refresh with internet available; service worker replaces the old app cache.
-- Test on the actual Android phone (HTML and PWA); no device-side data migration required.
+Note: The HTML file alone works as a local standalone app but local-file storage is separate from the installed PWA origin. Use the same existing PWA URL for real work.
