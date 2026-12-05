@@ -1,26 +1,20 @@
-Radhika Wash Manager v3.3.23 - Editable Default Prices + Bike/Scooty
+Radhika Wash Manager v3.3.24 — Vehicle Category Reports
 
-Deploy the six ZIP contents into the EXISTING GitHub Pages directory/repository.
-Do not upload this ZIP itself as a single file. Replace index.html, sw.js,
-manifest.webmanifest, icons, README.txt. Refresh while online once after upload.
+New:
+- Home > Vehicle-wise Wash Summary: Today / This Month / All Time.
+- Separate counts: Cars, Bikes, Scooty, Tractor, Tractor + Trolley, Bus, Truck, Other Vehicles, Unclassified.
+- Billed wash sales, collected to date and pending payments, separated by vehicle group.
+- Tap home category cards to filter Records for the same period.
+- Records > Vehicle Category filter, comparative category-wise income table, and CSV export.
+- Historical Custom Vehicle entries with unknown type remain Unclassified; no guesses or back-filling.
+- Read-only reporting: does not alter saved entries, worker incentives, payment history or salary.
 
-WHAT'S NEW
-- Change Small, Medium, Large Car default prices from Business Info or Settings.
-- Bike and Scooty added under Custom Vehicle dropdown; editable defaults (₹50 each initially).
-- Selecting Bike/Scooty auto-fills the current default; other custom vehicle types still use manual pricing.
-- New Wash, returning customers, existing-vehicle selection, Business Info and WhatsApp price text use saved current defaults.
-- Each individual wash Base Service Price remains independently editable.
-- Saved prices included in Full JSON and existing Drive backup settings.
-- Old records, customer payments, workers' incentives, receipts and their prices are untouched.
+Accounting:
+- Counts use wash date, collected is linked payments RECEIVED TO DATE (could be paid after wash date).
+- Membership sales and other income are NOT allocated to individual wash categories; see Finance.
 
-BEFORE DEPLOY
-1. Export Full JSON Backup from live app and store it outside phone browser storage.
-2. Back up your current GitHub repo files.
-3. Copy all six ZIP files into the existing project, then open online and refresh.
-4. Check version v3.3.23 and change defaults using Business Info or Drive & Settings.
-5. Test a Bike/Scooty entry in Test Mode before use with real payments.
-
-TESTS
-- 37 isolated pricing/validation/source checks passed; JavaScript parse check passed.
-- In-browser navigation was unavailable in the testing environment, so actual Android PWA/Google Drive syncing not verified.
-- The Custom Vehicle worker incentive remains independent of Car Incentive Slab Count.
+Installation:
+- First export Full JSON Backup; keep a separate copy.
+- Replace all six GitHub Pages files with the contents of this ZIP, on the existing app site.
+- After deploy, refresh with internet available; service worker replaces the old app cache.
+- Test on the actual Android phone (HTML and PWA); no device-side data migration required.
