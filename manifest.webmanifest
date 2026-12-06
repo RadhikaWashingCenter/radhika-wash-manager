@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Radhika Wash Manager",
-  "short_name": "Radhika Wash",
-  "description": "Offline-first Radhika Washing Center operations, wages and staff incentives",
+  "name": "Washing Center Manager",
+  "short_name": "Washing Center",
+  "description": "Offline-first washing center operations, wages and staff incentives",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
