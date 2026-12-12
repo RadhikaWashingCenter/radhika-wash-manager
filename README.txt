@@ -30,3 +30,20 @@ Install: export and verify a Full JSON Backup, then replace all SIX files in the
 SAME GitHub Pages repo. Refresh online. Do not clear browser storage or uninstall.
 Test: in Test Mode, check attendance rules, assignment warnings and Salary preview.
 Actual Android install and Google Drive cloud sync require separate device testing.
+
+
+v3.3.35 NOTES VISIBILITY FIX
+- Saved Wash Notes now appear in expanded Records cards.
+- Saved Salary Advance notes now appear under the Worker in the advance history table.
+- No storage migration, salary/incentive/payment calculation changes or automatic note editing.
+- Back up Live records before installing.
+
+
+v3.3.36 NOTES HISTORY VISIBILITY
+- Salary Paid Register: show saved salary payment note.
+- Customer Payments/Refunds: show payment note or refund reason.
+- Stock Transaction History: show saved buy/use note.
+- Recent Cash Closings + Reconciliation Audit: show saved closing note.
+- Notes display is private/internal, escaped, and hidden if empty.
+- Existing source data, calculations and stable storage keys remain unchanged.
+- Take Full JSON Backup before deploying.
